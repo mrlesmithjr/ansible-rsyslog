@@ -4,4 +4,4 @@
   tasks:
     - name: Include ansible-rsyslog
       include_role:
-        name: ansible-rsyslog
+        name: mrlesmithjr.rsyslog
