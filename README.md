@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** I no longer use this role and can't keep it maintained or tested. Existing Galaxy installs keep working, but there will be no further fixes.
+
 # ansible-rsyslog
 
 Ansible role to install/configure rsyslog
